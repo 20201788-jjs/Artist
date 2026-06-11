@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/feedFragment">
+
+    <!-- 로그인 -->
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.artist.ui.auth.LoginFragment"
+        android:label="로그인">
+        <action android:id="@+id/action_login_to_feed"
+            app:destination="@id/feedFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true"/>
+        <action android:id="@+id/action_login_to_register"
+            app:destination="@id/registerFragment"/>
+    </fragment>
+
+    <!-- 회원가입 -->
+    <fragment
+        android:id="@+id/registerFragment"
+        android:name="com.example.artist.ui.auth.RegisterFragment"
+        android:label="회원가입">
+        <action android:id="@+id/action_register_to_feed"
+            app:destination="@id/feedFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true"/>
+    </fragment>
+
+    <!-- 공연 탭 -->
+    <fragment
+        android:id="@+id/feedFragment"
+        android:name="com.example.artist.ui.feed.FeedFragment"
+        android:label="공연">
+        <action android:id="@+id/action_feed_to_concert_detail"
+            app:destination="@id/concertDetailFragment"/>
+    </fragment>
+
+    <!-- 검색 탭 -->
+    <fragment
+        android:id="@+id/searchFragment"
+        android:name="com.example.artist.ui.search.SearchFragment"
+        android:label="검색">
+        <action android:id="@+id/action_search_to_concert_detail"
+            app:destination="@id/concertDetailFragment"/>
+        <action android:id="@+id/action_search_to_artist_profile"
+            app:destination="@id/artistProfileFragment"/>
+    </fragment>
+
+    <!-- 지도 탭 -->
+    <fragment
+        android:id="@+id/mapFragment"
+        android:name="com.example.artist.ui.map.MapFragment"
+        android:label="지도">
+        <action android:id="@+id/action_map_to_concert_detail"
+            app:destination="@id/concertDetailFragment"/>
+    </fragment>
+
+    <!-- 게시판 탭 -->
+    <fragment
+        android:id="@+id/boardFragment"
+        android:name="com.example.artist.ui.board.BoardFragment"
+        android:label="게시판"/>
+
+    <!-- 마이페이지 탭 -->
+    <fragment
+        android:id="@+id/myPageFragment"
+        android:name="com.example.artist.ui.mypage.MyPageFragment"
+        android:label="마이페이지">
+        <action android:id="@+id/action_mypage_to_post"
+            app:destination="@id/postPerformanceFragment"/>
+        <action android:id="@+id/action_mypage_to_login"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/nav_graph"
+            app:popUpToInclusive="true"/>
+        <action android:id="@+id/action_mypage_to_my_concerts"
+            app:destination="@id/myConcertsFragment"/>
+        <action android:id="@+id/action_mypage_to_liked_concerts"
+            app:destination="@id/likedConcertsFragment"/>
+        <action android:id="@+id/action_mypage_to_concert_detail"
+            app:destination="@id/concertDetailFragment"/>
+    </fragment>
+
+    <!-- 공연 상세 -->
+    <fragment
+        android:id="@+id/concertDetailFragment"
+        android:name="com.example.artist.ui.concert.ConcertDetailFragment"
+        android:label="공연 상세">
+        <argument
+            android:name="performanceId"
+            app:argType="string"/>
+    </fragment>
+
+    <!-- 예술가 프로필 -->
+    <fragment
+        android:id="@+id/artistProfileFragment"
+        android:name="com.example.artist.ui.profile.ArtistProfileFragment"
+        android:label="프로필">
+        <argument
+            android:name="artistId"
+            app:argType="string"/>
+        <action android:id="@+id/action_artist_profile_to_concert_detail"
+            app:destination="@id/concertDetailFragment"/>
+    </fragment>
+
+    <!-- 공연 등록 -->
+    <fragment
+        android:id="@+id/postPerformanceFragment"
+        android:name="com.example.artist.ui.post.PostPerformanceFragment"
+        android:label="공연 등록"/>
+
+    <!-- 내 공연 관리 -->
+    <fragment
+        android:id="@+id/myConcertsFragment"
+        android:name="com.example.artist.ui.mypage.MyConcertsFragment"
+        android:label="내 공연 관리"/>
+
+    <!-- 찜한 공연 목록 -->
+    <fragment
+        android:id="@+id/likedConcertsFragment"
+        android:name="com.example.artist.ui.mypage.LikedConcertsFragment"
+        android:label="찜한 공연">
+        <action android:id="@+id/action_liked_concerts_to_concert_detail"
+            app:destination="@id/concertDetailFragment"/>
+    </fragment>
+
+</navigation>

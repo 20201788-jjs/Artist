@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    오방색 (국악 컨셉) — 원색 기반
+    청(靑) #1565C0  적(赤) #D32F2F  황(黃) #FDD835
+    백(白) #FFFFFF   흑(黑) #1A1A1A
+-->
+<resources>
+    <!-- 청(靑) 파란색 — 메인, 일반 버튼 -->
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="primary_light">#1E88E5</color>
+
+    <!-- 적(赤) 빨간색 — 핵심 포인트 -->
+    <color name="accent">#D32F2F</color>
+    <color name="accent_dark">#B71C1C</color>
+
+    <!-- 황(黃) 노란색 — 프로필 수정, Artist 배지, 태그 -->
+    <color name="highlight">#FDD835</color>
+    <color name="highlight_dark">#F9A825</color>
+
+    <!-- 백(白) 흰색 — 배경 -->
+    <color name="background">#FFFFFF</color>
+    <color name="surface">#F5F5F5</color>
+    <color name="card_background">#FFFFFF</color>
+
+    <!-- 흑(黑) — 텍스트, 라인 -->
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#424242</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_hint">#757575</color>
+
+    <!-- 기타 -->
+    <color name="divider">#E0E0E0</color>
+    <color name="image_placeholder">#BDBDBD</color>
+    <color name="badge_free_bg">#FDD835</color>
+    <color name="badge_free_text">#1A1A1A</color>
+    <color name="badge_paid_bg">#D32F2F</color>
+    <color name="badge_paid_text">#FFFFFF</color>
+
+    <!-- 하단 네비게이션 -->
+    <color name="nav_selected">#1565C0</color>
+    <color name="nav_unselected">#757575</color>
+</resources>

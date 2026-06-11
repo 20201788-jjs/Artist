@@ -1,0 +1,49 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.Artist" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/text_on_primary</item>
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorOnSecondary">@color/text_on_primary</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="colorControlNormal">@color/text_secondary</item>
+        <item name="colorControlActivated">@color/primary</item>
+        <item name="materialButtonStyle">@style/Widget.App.Button</item>
+    </style>
+
+    <style name="Theme.Artist" parent="Base.Theme.Artist" />
+
+    <style name="Widget.App.Button" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/primary</item>
+        <item name="android:textColor">@color/text_on_primary</item>
+        <item name="cornerRadius">28dp</item>
+        <item name="strokeColor">@color/text_primary</item>
+        <item name="strokeWidth">1.5dp</item>
+    </style>
+
+    <style name="Widget.App.Button.Accent" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/accent</item>
+        <item name="android:textColor">@color/text_on_primary</item>
+        <item name="cornerRadius">28dp</item>
+        <item name="strokeColor">@color/text_primary</item>
+        <item name="strokeWidth">1.5dp</item>
+    </style>
+
+    <style name="Widget.App.Button.Yellow" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/highlight</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="cornerRadius">28dp</item>
+        <item name="strokeColor">@color/text_primary</item>
+        <item name="strokeWidth">1.5dp</item>
+    </style>
+
+    <style name="Widget.App.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/text_secondary</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="cornerRadius">18dp</item>
+    </style>
+</resources>
